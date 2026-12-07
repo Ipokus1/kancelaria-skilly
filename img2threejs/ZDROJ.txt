@@ -1,0 +1,4 @@
+zdroj: https://github.com/img2threejs/img2threejs
+commit: 0c0c49bc168e648dbaf9c8c080474de0b3a941b6
+licencia: Apache License
+skontrolované: 2026-11-26 (Claude v chate, pravidlo BEZPEČNÉ SKILLY)

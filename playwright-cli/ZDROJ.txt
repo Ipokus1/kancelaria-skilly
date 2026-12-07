@@ -1,0 +1,4 @@
+zdroj: https://github.com/microsoft/playwright-cli
+commit: dc5f4d5616ab5a28ded12fd7101a4d49bd59a820
+licencia: Apache License
+skontrolované: 2026-11-26 (Claude v chate, pravidlo BEZPEČNÉ SKILLY)

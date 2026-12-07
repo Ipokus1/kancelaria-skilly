@@ -1,0 +1,4 @@
+zdroj: https://github.com/Moh4696/cinematic-skill
+commit: bf435561c6203f90f971300efe952b68b5ec3417
+licencia: MIT License
+skontrolované: 2026-11-26 (Claude v chate, pravidlo BEZPEČNÉ SKILLY)

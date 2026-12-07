@@ -1,0 +1,4 @@
+zdroj: https://github.com/jamesondh/chimera-vocal-synth
+commit: 1beb677f0ac5e94b32b87cd043f57e965e2fc2e7
+licencia: MIT License
+skontrolované: 2026-11-26 (Claude v chate)
